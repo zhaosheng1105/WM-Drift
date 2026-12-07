@@ -1,0 +1,7 @@
+*.m text eol=lf
+*.md text eol=lf
+*.mat binary
+*.gif binary
+*.mp4 binary
+*.png binary
+*.webp binary
