@@ -9,7 +9,17 @@
 
 > **TL;DR** &nbsp; WM-PRTA uses a world model and independent wheel torques to sustain drifting while following a moving leader, orbiting it, and responding to sudden braking.
 
-This repository includes a closed-loop MATLAB implementation of **world-model-based predictive reference and torque allocation (WM-PRTA)**, four CarSim demonstrations, selected benchmark results, and the [manuscript appendix figures](#appendix-figures).
+This repository includes a closed-loop MATLAB implementation of **world-model-based predictive reference and torque allocation (WM-PRTA)**, a synchronized real-vehicle replay, four CarSim demonstrations, and the [manuscript appendix figures](#appendix-figures).
+
+## Real-vehicle experiment
+
+A 1:7-scale Tianbot followed a variable-speed **virtual leader** on a figure-eight course. The leader state came from a software-generated reference and required no real-time perception of a lead vehicle. Onboard sensing supplied the Tianbot's own state estimate.
+
+The 20-second replay aligns trackside footage with the logged Tianbot pose, the offline-reconstructed virtual-leader trajectory, and the speed, sideslip, and center-distance traces.
+
+![Synchronized Tianbot trackside footage and logged trajectory replay for the complete figure-eight trial](assets/videos/real-vehicle-figure-eight-synchronized.webp)
+
+[Synchronized MP4](assets/videos/real-vehicle-figure-eight-synchronized.mp4) · [Original camera MP4](assets/videos/real-vehicle-figure-eight-original.mp4) · [Trial data and synchronization notes](data/real-vehicle/README.md)
 
 ## CarSim demonstrations
 
